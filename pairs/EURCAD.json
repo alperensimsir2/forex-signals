@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-02T18:20:38Z",
+  "generated_at": "2026-12-02T22:56:55Z",
   "trade_date": "2026-12-02",
   "display_symbol": "EUR/CAD",
   "symbol": "EURCAD",
@@ -5190,7 +5190,7 @@
       "date": "2026-12-02",
       "open": 1.5498,
       "high": 1.5503,
-      "low": 1.5419,
+      "low": 1.5414,
       "close": 1.5424,
       "sma_9": 1.55712,
       "sma_20": 1.5669,
@@ -5203,36 +5203,36 @@
       "bb_upper": 1.58831,
       "bb_middle": 1.5669,
       "bb_lower": 1.5455,
-      "stoch_k": 7.457874,
-      "stoch_d": 7.570303
+      "stoch_k": 7.937973,
+      "stoch_d": 7.730336
     }
   ],
   "latest_state": {
     "rsi_14": 22.1097,
-    "stoch_k": 7.457874,
-    "stoch_d": 7.570303,
+    "stoch_k": 7.937973,
+    "stoch_d": 7.730336,
     "macd": -0.0071,
     "macd_signal": -0.004857,
     "macd_hist": -0.002243,
-    "atr_14": 0.007121,
+    "atr_14": 0.007157,
     "bb_width_vs_6mo_low_pct": 92.9,
     "donchian_high_20": 1.5888,
-    "donchian_low_20": 1.5419,
+    "donchian_low_20": 1.5414,
     "high_52w": 1.6283,
-    "low_52w": 1.5419
+    "low_52w": 1.5414
   },
   "scan_ids": [
     "bb_breakout_down",
     "lh_ll",
     "lower_lows_3",
-    "marubozu_bearish",
     "rsi_oversold",
     "sma200_below",
     "sma20_below",
     "sma50_below",
     "sma50_falling",
     "sma9_below",
-    "stoch_oversold"
+    "stoch_oversold",
+    "stoch_oversold_turning_up"
   ],
   "scan_count": 11,
   "composites_matched": []
