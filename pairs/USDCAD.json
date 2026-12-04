@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-04T02:11:47Z",
+  "generated_at": "2026-12-04T11:35:48Z",
   "trade_date": "2026-12-04",
   "display_symbol": "USD/CAD",
   "symbol": "USDCAD",
@@ -5189,32 +5189,32 @@
     {
       "date": "2026-12-04",
       "open": 1.4267,
-      "high": 1.4279,
-      "low": 1.4263,
-      "close": 1.4272,
-      "sma_9": 1.42528,
+      "high": 1.4287,
+      "low": 1.4261,
+      "close": 1.4271,
+      "sma_9": 1.42527,
       "sma_20": 1.42819,
       "sma_50": 1.41727,
       "sma_200": 1.39957,
-      "rsi_14": 56.161256,
-      "macd": 0.002973,
-      "macd_signal": 0.003912,
-      "macd_hist": -0.00094,
+      "rsi_14": 56.041089,
+      "macd": 0.002965,
+      "macd_signal": 0.003911,
+      "macd_hist": -0.000946,
       "bb_upper": 1.43653,
       "bb_middle": 1.42819,
-      "bb_lower": 1.41985,
-      "stoch_k": 35.884354,
-      "stoch_d": 36.678005
+      "bb_lower": 1.41984,
+      "stoch_k": 35.714286,
+      "stoch_d": 36.621315
     }
   ],
   "latest_state": {
-    "rsi_14": 56.161256,
-    "stoch_k": 35.884354,
-    "stoch_d": 36.678005,
-    "macd": 0.002973,
-    "macd_signal": 0.003912,
-    "macd_hist": -0.00094,
-    "atr_14": 0.00545,
+    "rsi_14": 56.041089,
+    "stoch_k": 35.714286,
+    "stoch_d": 36.621315,
+    "macd": 0.002965,
+    "macd_signal": 0.003911,
+    "macd_hist": -0.000946,
+    "atr_14": 0.005522,
     "bb_width_vs_6mo_low_pct": 11.1,
     "donchian_high_20": 1.4384,
     "donchian_low_20": 1.4179,
@@ -5222,7 +5222,8 @@
     "low_52w": 1.3523
   },
   "scan_ids": [
-    "inside_day",
+    "hh_hl",
+    "higher_highs_3",
     "nr4",
     "sma200_above",
     "sma20_near",
@@ -5230,6 +5231,6 @@
     "sma50_rising",
     "sma9_near"
   ],
-  "scan_count": 7,
+  "scan_count": 8,
   "composites_matched": []
 }
