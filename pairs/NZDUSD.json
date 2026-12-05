@@ -1,31 +1,11 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-04T11:35:48Z",
-  "trade_date": "2026-12-04",
+  "generated_at": "2026-12-05T04:33:38Z",
+  "trade_date": "2026-12-05",
   "display_symbol": "NZD/USD",
   "symbol": "NZDUSD",
   "category": "major",
   "history": [
-    {
-      "date": "2026-03-13",
-      "open": 0.5854,
-      "high": 0.5862,
-      "low": 0.5803,
-      "close": 0.5853,
-      "sma_9": 0.58952,
-      "sma_20": 0.59347,
-      "sma_50": 0.59802,
-      "sma_200": 0.58273,
-      "rsi_14": 38.770953,
-      "macd": -0.002653,
-      "macd_signal": -0.002,
-      "macd_hist": -0.000653,
-      "bb_upper": 0.60312,
-      "bb_middle": 0.59347,
-      "bb_lower": 0.58382,
-      "stoch_k": 36.504807,
-      "stoch_d": 39.011345
-    },
     {
       "date": "2026-03-14",
       "open": 0.5776,
@@ -5205,35 +5185,58 @@
       "bb_lower": 0.54002,
       "stoch_k": 6.927169,
       "stoch_d": 11.081543
+    },
+    {
+      "date": "2026-12-04",
+      "open": 0.53887,
+      "high": 0.54011,
+      "low": 0.53605,
+      "close": 0.53802,
+      "sma_9": 0.54346,
+      "sma_20": 0.54615,
+      "sma_50": 0.55605,
+      "sma_200": 0.5736,
+      "rsi_14": 26.022363,
+      "macd": -0.00432,
+      "macd_signal": -0.003924,
+      "macd_hist": -0.000396,
+      "bb_upper": 0.55356,
+      "bb_middle": 0.54615,
+      "bb_lower": 0.53874,
+      "stoch_k": 10.594561,
+      "stoch_d": 9.56835
     }
   ],
   "latest_state": {
-    "rsi_14": 27.029609,
-    "stoch_k": 6.927169,
-    "stoch_d": 11.081543,
-    "macd": -0.004086,
-    "macd_signal": -0.003824,
-    "macd_hist": -0.000262,
-    "atr_14": 0.003594,
-    "bb_width_vs_6mo_low_pct": 23.0,
+    "rsi_14": 26.022363,
+    "stoch_k": 10.594561,
+    "stoch_d": 9.56835,
+    "macd": -0.00432,
+    "macd_signal": -0.003924,
+    "macd_hist": -0.000396,
+    "atr_14": 0.003627,
+    "bb_width_vs_6mo_low_pct": 36.5,
     "donchian_high_20": 0.55786,
-    "donchian_low_20": 0.53874,
+    "donchian_low_20": 0.53605,
     "high_52w": 0.5996,
-    "low_52w": 0.53874
+    "low_52w": 0.53605
   },
   "scan_ids": [
     "bb_breakout_down",
+    "composite_oversold_reversal",
     "lh_ll",
     "lower_lows_3",
-    "marubozu_bearish",
     "rsi_oversold",
     "sma200_extended_below",
     "sma20_below",
     "sma50_extended_below",
     "sma50_falling",
-    "sma9_extended_below",
-    "stoch_oversold"
+    "sma9_below",
+    "stoch_oversold",
+    "stoch_oversold_turning_up"
   ],
-  "scan_count": 11,
-  "composites_matched": []
+  "scan_count": 12,
+  "composites_matched": [
+    "composite_oversold_reversal"
+  ]
 }
