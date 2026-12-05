@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-05T04:33:38Z",
+  "generated_at": "2026-12-05T09:23:29Z",
   "trade_date": "2026-12-05",
   "display_symbol": "AUD/CAD",
   "symbol": "AUDCAD",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2026-12-05",
-      "open": 0.94439,
-      "high": 0.94579,
-      "low": 0.93454,
+      "open": 0.93613,
+      "high": 0.93613,
+      "low": 0.93613,
       "close": 0.93612998723984,
       "sma_9": 0.94446,
       "sma_20": 0.94996,
@@ -5203,34 +5203,34 @@
       "bb_upper": 0.96625,
       "bb_middle": 0.94996,
       "bb_lower": 0.93367,
-      "stoch_k": 32.547344,
-      "stoch_d": 36.538245
+      "stoch_k": 31.727336,
+      "stoch_d": 36.264909
     }
   ],
   "latest_state": {
     "rsi_14": 24.851104,
-    "stoch_k": 32.547344,
-    "stoch_d": 36.538245,
+    "stoch_k": 31.727336,
+    "stoch_d": 36.264909,
     "macd": -0.007677,
     "macd_signal": -0.007754,
     "macd_hist": 7.7e-05,
-    "atr_14": 0.006339,
+    "atr_14": 0.006157,
     "bb_width_vs_6mo_low_pct": 89.7,
     "donchian_high_20": 0.96726,
-    "donchian_low_20": 0.93454,
+    "donchian_low_20": 0.93507,
     "high_52w": 1.00111,
-    "low_52w": 0.93454
+    "low_52w": 0.93507
   },
   "scan_ids": [
-    "lh_ll",
-    "lower_lows_3",
+    "inside_day",
+    "nr4",
+    "nr7",
     "rsi_oversold",
     "sma200_below",
     "sma20_below",
     "sma50_extended_below",
     "sma50_falling",
-    "sma9_below",
-    "tweezer_top"
+    "sma9_below"
   ],
   "scan_count": 9,
   "composites_matched": []
