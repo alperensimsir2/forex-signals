@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-08T08:22:18Z",
+  "generated_at": "2026-12-08T11:59:51Z",
   "trade_date": "2026-12-08",
   "display_symbol": "AUD/CAD",
   "symbol": "AUDCAD",
@@ -5191,29 +5191,29 @@
       "open": 0.93783,
       "high": 0.93822,
       "low": 0.93397,
-      "close": 0.93730998039246,
-      "sma_9": 0.9414,
-      "sma_20": 0.94578,
-      "sma_50": 0.96458,
+      "close": 0.93770998716354,
+      "sma_9": 0.94145,
+      "sma_20": 0.9458,
+      "sma_50": 0.96459,
       "sma_200": 0.98188,
-      "rsi_14": 27.689986,
-      "macd": -0.007783,
-      "macd_signal": -0.007801,
-      "macd_hist": 1.8e-05,
-      "bb_upper": 0.95856,
-      "bb_middle": 0.94578,
-      "bb_lower": 0.93301,
-      "stoch_k": 13.100237,
-      "stoch_d": 13.858479
+      "rsi_14": 28.578723,
+      "macd": -0.007751,
+      "macd_signal": -0.007794,
+      "macd_hist": 4.3e-05,
+      "bb_upper": 0.95852,
+      "bb_middle": 0.9458,
+      "bb_lower": 0.93308,
+      "stoch_k": 13.874543,
+      "stoch_d": 14.116581
     }
   ],
   "latest_state": {
-    "rsi_14": 27.689986,
-    "stoch_k": 13.100237,
-    "stoch_d": 13.858479,
-    "macd": -0.007783,
-    "macd_signal": -0.007801,
-    "macd_hist": 1.8e-05,
+    "rsi_14": 28.578723,
+    "stoch_k": 13.874543,
+    "stoch_d": 14.116581,
+    "macd": -0.007751,
+    "macd_signal": -0.007794,
+    "macd_hist": 4.3e-05,
     "atr_14": 0.005615,
     "bb_width_vs_6mo_low_pct": 83.3,
     "donchian_high_20": 0.96303,
@@ -5222,8 +5222,7 @@
     "low_52w": 0.93397
   },
   "scan_ids": [
-    "composite_oversold_reversal",
-    "hammer",
+    "doji",
     "lh_ll",
     "lower_lows_3",
     "macd_bull_cross",
@@ -5236,8 +5235,6 @@
     "sma9_below",
     "stoch_oversold"
   ],
-  "scan_count": 13,
-  "composites_matched": [
-    "composite_oversold_reversal"
-  ]
+  "scan_count": 12,
+  "composites_matched": []
 }
