@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3.1",
-  "generated_at": "2026-12-05T09:23:29Z",
-  "trade_date": "2026-12-05",
+  "generated_at": "2026-12-08T08:22:18Z",
+  "trade_date": "2026-12-08",
   "universe_size": 28,
   "threshold_notes": "SMA bands from pooled (close-SMA)/SMA % over all cached bars: SMA9/20/50 inner=p40 |distance| (hugging ends), outer=p88 tail (stretched); SMA200 modest=p50 / extended=p88 on positive side (mirrored below); no near band.",
   "sma_band_thresholds_pct": {
@@ -44,15 +44,9 @@
       "lean": "bullish",
       "pairs": [
         "AUD/CAD",
-        "AUD/USD",
-        "EUR/CAD",
-        "EUR/USD",
-        "GBP/CAD",
-        "GBP/USD",
-        "NZD/CAD",
-        "NZD/USD"
+        "AUD/USD"
       ],
-      "match_count": 8,
+      "match_count": 2,
       "low_information": false
     },
     {
@@ -100,7 +94,7 @@
       "category": "momentum",
       "lean": "bearish",
       "pairs": [
-        "AUD/CHF"
+        "AUD/NZD"
       ],
       "match_count": 1,
       "low_information": false
@@ -111,16 +105,13 @@
       "category": "momentum",
       "lean": "bullish",
       "pairs": [
+        "AUD/CAD",
         "CHF/JPY",
-        "EUR/CAD",
-        "EUR/USD",
-        "GBP/CAD",
-        "GBP/USD",
         "NZD/CAD",
         "NZD/CHF",
         "NZD/USD"
       ],
-      "match_count": 8,
+      "match_count": 5,
       "low_information": false
     },
     {
@@ -129,17 +120,16 @@
       "category": "momentum",
       "lean": "bearish",
       "pairs": [
-        "AUD/CHF",
-        "AUD/NZD",
         "CAD/CHF",
-        "CAD/JPY",
+        "EUR/CHF",
+        "EUR/NZD",
         "GBP/AUD",
         "GBP/CHF",
         "GBP/JPY",
         "GBP/NZD",
         "USD/CHF"
       ],
-      "match_count": 9,
+      "match_count": 8,
       "low_information": false
     },
     {
@@ -148,11 +138,9 @@
       "category": "momentum",
       "lean": "bullish",
       "pairs": [
-        "EUR/USD",
-        "GBP/USD",
-        "NZD/USD"
+        "NZD/CHF"
       ],
-      "match_count": 3,
+      "match_count": 1,
       "low_information": false
     },
     {
@@ -161,9 +149,11 @@
       "category": "momentum",
       "lean": "bearish",
       "pairs": [
-        "CAD/JPY"
+        "EUR/NZD",
+        "GBP/NZD",
+        "USD/CHF"
       ],
-      "match_count": 1,
+      "match_count": 3,
       "low_information": false
     },
     {
@@ -171,9 +161,12 @@
       "name": "MACD bullish crossover",
       "category": "macd",
       "lean": "bullish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "AUD/CAD",
+        "NZD/JPY"
+      ],
+      "match_count": 2,
+      "low_information": false
     },
     {
       "scan_id": "macd_bear_cross",
@@ -189,11 +182,9 @@
       "name": "MACD zero-line cross up",
       "category": "macd",
       "lean": "bullish",
-      "pairs": [
-        "GBP/CHF"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "macd_zero_cross_down",
@@ -210,16 +201,26 @@
       "category": "trend",
       "lean": "neutral",
       "pairs": [
-        "AUD/JPY",
-        "EUR/AUD",
+        "AUD/CHF",
+        "AUD/NZD",
+        "CAD/JPY",
+        "EUR/CAD",
         "EUR/GBP",
         "EUR/JPY",
+        "EUR/NZD",
+        "EUR/USD",
         "GBP/AUD",
+        "GBP/CAD",
         "GBP/JPY",
-        "NZD/CHF",
-        "USD/CAD"
+        "GBP/NZD",
+        "GBP/USD",
+        "NZD/CAD",
+        "NZD/JPY",
+        "NZD/USD",
+        "USD/CAD",
+        "USD/JPY"
       ],
-      "match_count": 8,
+      "match_count": 18,
       "low_information": false
     },
     {
@@ -228,16 +229,14 @@
       "category": "trend",
       "lean": "bullish",
       "pairs": [
-        "AUD/CHF",
-        "AUD/NZD",
-        "CAD/JPY",
+        "CAD/CHF",
+        "EUR/AUD",
         "EUR/CHF",
-        "EUR/NZD",
         "GBP/CHF",
-        "GBP/NZD",
-        "USD/JPY"
+        "NZD/CHF",
+        "USD/CHF"
       ],
-      "match_count": 8,
+      "match_count": 6,
       "low_information": false
     },
     {
@@ -245,12 +244,9 @@
       "name": "Extended above SMA 9",
       "category": "trend",
       "lean": "bullish",
-      "pairs": [
-        "CAD/CHF",
-        "USD/CHF"
-      ],
-      "match_count": 2,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "sma9_below",
@@ -259,16 +255,11 @@
       "lean": "bearish",
       "pairs": [
         "AUD/CAD",
+        "AUD/JPY",
         "AUD/USD",
-        "CHF/JPY",
-        "EUR/CAD",
-        "EUR/USD",
-        "GBP/CAD",
-        "GBP/USD",
-        "NZD/JPY",
-        "NZD/USD"
+        "CHF/JPY"
       ],
-      "match_count": 9,
+      "match_count": 4,
       "low_information": false
     },
     {
@@ -276,11 +267,9 @@
       "name": "Extended below SMA 9",
       "category": "trend",
       "lean": "bearish",
-      "pairs": [
-        "NZD/CAD"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "sma20_near",
@@ -290,18 +279,19 @@
       "pairs": [
         "AUD/CHF",
         "AUD/NZD",
-        "EUR/AUD",
-        "EUR/CHF",
         "EUR/GBP",
         "EUR/JPY",
         "EUR/NZD",
+        "EUR/USD",
         "GBP/AUD",
-        "GBP/CHF",
         "GBP/JPY",
+        "GBP/NZD",
         "NZD/CHF",
-        "USD/CAD"
+        "NZD/JPY",
+        "USD/CAD",
+        "USD/JPY"
       ],
-      "match_count": 12,
+      "match_count": 13,
       "low_information": false
     },
     {
@@ -310,12 +300,14 @@
       "category": "trend",
       "lean": "bullish",
       "pairs": [
+        "CAD/CHF",
         "CAD/JPY",
-        "GBP/NZD",
-        "USD/CHF",
-        "USD/JPY"
+        "EUR/AUD",
+        "EUR/CHF",
+        "GBP/CHF",
+        "USD/CHF"
       ],
-      "match_count": 4,
+      "match_count": 6,
       "low_information": false
     },
     {
@@ -323,11 +315,9 @@
       "name": "Extended above SMA 20",
       "category": "trend",
       "lean": "bullish",
-      "pairs": [
-        "CAD/CHF"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "sma20_below",
@@ -340,13 +330,12 @@
         "AUD/USD",
         "CHF/JPY",
         "EUR/CAD",
-        "EUR/USD",
         "GBP/CAD",
         "GBP/USD",
-        "NZD/JPY",
+        "NZD/CAD",
         "NZD/USD"
       ],
-      "match_count": 10,
+      "match_count": 9,
       "low_information": false
     },
     {
@@ -354,11 +343,9 @@
       "name": "Extended below SMA 20",
       "category": "trend",
       "lean": "bearish",
-      "pairs": [
-        "NZD/CAD"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "sma50_near",
@@ -366,14 +353,18 @@
       "category": "trend",
       "lean": "neutral",
       "pairs": [
-        "AUD/NZD",
+        "CAD/JPY",
         "EUR/CHF",
         "EUR/GBP",
+        "EUR/JPY",
+        "EUR/NZD",
         "GBP/CHF",
         "GBP/JPY",
+        "GBP/NZD",
+        "NZD/CHF",
         "USD/CAD"
       ],
-      "match_count": 6,
+      "match_count": 10,
       "low_information": false
     },
     {
@@ -383,15 +374,12 @@
       "lean": "bullish",
       "pairs": [
         "CAD/CHF",
-        "CAD/JPY",
         "EUR/AUD",
-        "EUR/NZD",
         "GBP/AUD",
-        "GBP/NZD",
         "USD/CHF",
         "USD/JPY"
       ],
-      "match_count": 8,
+      "match_count": 5,
       "low_information": false
     },
     {
@@ -410,15 +398,15 @@
       "lean": "bearish",
       "pairs": [
         "AUD/CHF",
-        "AUD/JPY",
+        "AUD/NZD",
         "CHF/JPY",
         "EUR/CAD",
-        "EUR/JPY",
         "EUR/USD",
         "GBP/CAD",
         "GBP/USD",
-        "NZD/CHF",
-        "NZD/JPY"
+        "NZD/CAD",
+        "NZD/JPY",
+        "NZD/USD"
       ],
       "match_count": 10,
       "low_information": false
@@ -430,11 +418,10 @@
       "lean": "bearish",
       "pairs": [
         "AUD/CAD",
-        "AUD/USD",
-        "NZD/CAD",
-        "NZD/USD"
+        "AUD/JPY",
+        "AUD/USD"
       ],
-      "match_count": 4,
+      "match_count": 3,
       "low_information": false
     },
     {
@@ -443,9 +430,9 @@
       "category": "trend",
       "lean": "bullish",
       "pairs": [
-        "AUD/NZD",
         "CAD/CHF",
         "EUR/AUD",
+        "EUR/CHF",
         "EUR/NZD",
         "GBP/AUD",
         "GBP/CHF",
@@ -474,10 +461,10 @@
       "pairs": [
         "AUD/CAD",
         "AUD/CHF",
+        "AUD/NZD",
         "CAD/JPY",
         "CHF/JPY",
         "EUR/CAD",
-        "EUR/CHF",
         "EUR/GBP",
         "EUR/JPY",
         "EUR/USD",
@@ -485,9 +472,10 @@
         "GBP/JPY",
         "GBP/USD",
         "NZD/CAD",
-        "NZD/CHF"
+        "NZD/CHF",
+        "NZD/JPY"
       ],
-      "match_count": 14,
+      "match_count": 15,
       "low_information": false
     },
     {
@@ -498,10 +486,9 @@
       "pairs": [
         "AUD/JPY",
         "AUD/USD",
-        "NZD/JPY",
         "NZD/USD"
       ],
-      "match_count": 4,
+      "match_count": 3,
       "low_information": false
     },
     {
@@ -509,18 +496,24 @@
       "name": "SMA 9 crossed above SMA 20",
       "category": "trend",
       "lean": "bullish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "AUD/CHF",
+        "AUD/NZD",
+        "EUR/CHF"
+      ],
+      "match_count": 3,
+      "low_information": false
     },
     {
       "scan_id": "sma9_cross_below_sma20",
       "name": "SMA 9 crossed below SMA 20",
       "category": "trend",
       "lean": "bearish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "GBP/AUD"
+      ],
+      "match_count": 1,
+      "low_information": false
     },
     {
       "scan_id": "sma20_cross_above_sma50",
@@ -564,10 +557,9 @@
       "category": "trend",
       "lean": "bullish",
       "pairs": [
-        "EUR/AUD",
-        "GBP/AUD"
+        "EUR/JPY"
       ],
-      "match_count": 2,
+      "match_count": 1,
       "low_information": false
     },
     {
@@ -576,7 +568,7 @@
       "category": "trend",
       "lean": "bearish",
       "pairs": [
-        "AUD/CHF"
+        "AUD/NZD"
       ],
       "match_count": 1,
       "low_information": false
@@ -586,11 +578,9 @@
       "name": "Price crossed above SMA 50",
       "category": "trend",
       "lean": "bullish",
-      "pairs": [
-        "EUR/CHF"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "price_cross_below_sma50",
@@ -615,9 +605,11 @@
       "name": "Price crossed below SMA 200",
       "category": "trend",
       "lean": "bearish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "AUD/NZD"
+      ],
+      "match_count": 1,
+      "low_information": false
     },
     {
       "scan_id": "sma50_rising",
@@ -672,11 +664,9 @@
       "name": "EMA fast crossed above EMA slow",
       "category": "trend",
       "lean": "bullish",
-      "pairs": [
-        "GBP/CHF"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "ema_fast_cross_below_slow",
@@ -701,45 +691,41 @@
       "name": "Close above upper Bollinger Band",
       "category": "volatility",
       "lean": "bullish",
-      "pairs": [
-        "CAD/CHF",
-        "EUR/NZD",
-        "GBP/NZD"
-      ],
-      "match_count": 3,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "bb_breakout_down",
       "name": "Close below lower Bollinger Band",
       "category": "volatility",
       "lean": "bearish",
-      "pairs": [
-        "NZD/CAD",
-        "NZD/USD"
-      ],
-      "match_count": 2,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "atr_expansion",
       "name": "ATR above recent average (expansion)",
       "category": "volatility",
       "lean": "neutral",
-      "pairs": [
-        "GBP/AUD"
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "atr_contraction",
       "name": "ATR below recent average (contraction)",
       "category": "volatility",
       "lean": "neutral",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "EUR/JPY",
+        "GBP/USD",
+        "NZD/CAD",
+        "NZD/CHF"
+      ],
+      "match_count": 4,
+      "low_information": false
     },
     {
       "scan_id": "donchian_high_20",
@@ -783,12 +769,16 @@
       "category": "volatility",
       "lean": "neutral",
       "pairs": [
-        "AUD/CAD",
+        "CAD/CHF",
+        "CHF/JPY",
         "EUR/NZD",
+        "EUR/USD",
+        "GBP/CHF",
         "GBP/JPY",
-        "GBP/NZD"
+        "GBP/USD",
+        "NZD/USD"
       ],
-      "match_count": 4,
+      "match_count": 8,
       "low_information": false
     },
     {
@@ -797,15 +787,9 @@
       "category": "volatility",
       "lean": "neutral",
       "pairs": [
-        "AUD/CHF",
-        "AUD/NZD",
-        "CHF/JPY",
-        "EUR/AUD",
-        "EUR/CAD",
-        "EUR/USD",
-        "USD/CAD"
+        "AUD/USD"
       ],
-      "match_count": 7,
+      "match_count": 1,
       "low_information": false
     },
     {
@@ -814,17 +798,11 @@
       "category": "volatility",
       "lean": "neutral",
       "pairs": [
-        "AUD/CAD",
-        "CAD/CHF",
-        "CAD/JPY",
-        "EUR/NZD",
-        "GBP/JPY",
-        "GBP/NZD",
-        "NZD/JPY",
-        "USD/CHF",
-        "USD/JPY"
+        "EUR/AUD",
+        "GBP/CAD",
+        "USD/CHF"
       ],
-      "match_count": 9,
+      "match_count": 3,
       "low_information": false
     },
     {
@@ -833,9 +811,9 @@
       "category": "volatility",
       "lean": "neutral",
       "pairs": [
-        "AUD/CAD",
-        "EUR/NZD",
-        "GBP/NZD"
+        "EUR/AUD",
+        "GBP/CAD",
+        "USD/CHF"
       ],
       "match_count": 3,
       "low_information": false
@@ -846,13 +824,20 @@
       "category": "price_action",
       "lean": "bullish",
       "pairs": [
-        "AUD/NZD",
-        "CAD/CHF",
+        "AUD/USD",
+        "EUR/AUD",
+        "EUR/CAD",
+        "EUR/CHF",
         "EUR/GBP",
-        "USD/CAD",
-        "USD/CHF"
+        "EUR/JPY",
+        "GBP/AUD",
+        "GBP/CAD",
+        "NZD/CAD",
+        "NZD/CHF",
+        "NZD/JPY",
+        "USD/CAD"
       ],
-      "match_count": 5,
+      "match_count": 12,
       "low_information": false
     },
     {
@@ -861,18 +846,16 @@
       "category": "price_action",
       "lean": "bearish",
       "pairs": [
+        "AUD/CAD",
+        "AUD/CHF",
         "AUD/JPY",
+        "AUD/NZD",
         "AUD/USD",
-        "CHF/JPY",
-        "EUR/USD",
-        "GBP/CAD",
-        "GBP/USD",
-        "NZD/CAD",
-        "NZD/CHF",
-        "NZD/JPY",
-        "NZD/USD"
+        "CAD/JPY",
+        "GBP/NZD",
+        "USD/JPY"
       ],
-      "match_count": 10,
+      "match_count": 8,
       "low_information": false
     },
     {
@@ -881,17 +864,20 @@
       "category": "price_action",
       "lean": "bullish",
       "pairs": [
-        "CAD/CHF",
-        "CAD/JPY",
+        "EUR/AUD",
+        "EUR/CAD",
         "EUR/CHF",
         "EUR/GBP",
         "EUR/JPY",
         "GBP/AUD",
-        "GBP/CHF",
-        "USD/CHF",
-        "USD/JPY"
+        "GBP/CAD",
+        "NZD/CAD",
+        "NZD/CHF",
+        "NZD/JPY",
+        "USD/CAD",
+        "USD/CHF"
       ],
-      "match_count": 9,
+      "match_count": 12,
       "low_information": false
     },
     {
@@ -900,16 +886,15 @@
       "category": "price_action",
       "lean": "bearish",
       "pairs": [
+        "AUD/CAD",
+        "AUD/CHF",
         "AUD/JPY",
-        "AUD/USD",
-        "GBP/CAD",
-        "GBP/USD",
-        "NZD/CAD",
-        "NZD/CHF",
-        "NZD/JPY",
-        "NZD/USD"
+        "AUD/NZD",
+        "CAD/JPY",
+        "GBP/NZD",
+        "USD/JPY"
       ],
-      "match_count": 8,
+      "match_count": 7,
       "low_information": false
     },
     {
@@ -917,18 +902,31 @@
       "name": "3-bar pullback in uptrend (above SMA 50)",
       "category": "price_action",
       "lean": "bullish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "CAD/CHF",
+        "CAD/JPY",
+        "EUR/NZD",
+        "GBP/NZD"
+      ],
+      "match_count": 4,
+      "low_information": false
     },
     {
       "scan_id": "pullback_3bar_downtrend",
       "name": "3-bar pullback in downtrend (below SMA 50)",
       "category": "price_action",
       "lean": "bearish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "AUD/CAD",
+        "EUR/CAD",
+        "EUR/GBP",
+        "EUR/JPY",
+        "NZD/CAD",
+        "NZD/CHF",
+        "NZD/JPY"
+      ],
+      "match_count": 7,
+      "low_information": false
     },
     {
       "scan_id": "weekend_gap_up",
@@ -953,9 +951,11 @@
       "name": "Gap fill up (price back through pre-gap close)",
       "category": "gaps",
       "lean": "bullish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true
+      "pairs": [
+        "USD/CHF"
+      ],
+      "match_count": 1,
+      "low_information": false
     },
     {
       "scan_id": "gap_fill_down",
@@ -972,12 +972,13 @@
       "category": "price_action",
       "lean": "neutral",
       "pairs": [
-        "EUR/GBP",
-        "EUR/JPY",
-        "GBP/JPY",
-        "USD/CHF"
+        "AUD/CHF",
+        "CAD/CHF",
+        "CAD/JPY",
+        "EUR/AUD",
+        "GBP/USD"
       ],
-      "match_count": 4,
+      "match_count": 5,
       "low_information": false,
       "detection_threshold": 0.1
     },
@@ -987,9 +988,11 @@
       "category": "price_action",
       "lean": "bullish",
       "pairs": [
-        "GBP/CHF"
+        "AUD/CAD",
+        "AUD/JPY",
+        "AUD/NZD"
       ],
-      "match_count": 1,
+      "match_count": 3,
       "low_information": false,
       "detection_threshold": 2.0
     },
@@ -998,9 +1001,16 @@
       "name": "Inverted hammer (long upper wick, body low)",
       "category": "price_action",
       "lean": "bullish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true,
+      "pairs": [
+        "EUR/CAD",
+        "EUR/CHF",
+        "EUR/GBP",
+        "GBP/AUD",
+        "GBP/CAD",
+        "USD/CAD"
+      ],
+      "match_count": 6,
+      "low_information": false,
       "detection_threshold": 2.0
     },
     {
@@ -1009,9 +1019,15 @@
       "category": "price_action",
       "lean": "bearish",
       "pairs": [
-        "CHF/JPY"
+        "AUD/USD",
+        "EUR/CAD",
+        "EUR/CHF",
+        "EUR/GBP",
+        "GBP/AUD",
+        "GBP/CAD",
+        "USD/CAD"
       ],
-      "match_count": 1,
+      "match_count": 7,
       "low_information": false,
       "detection_threshold": 2.0
     },
@@ -1020,11 +1036,9 @@
       "name": "Bullish engulfing",
       "category": "price_action",
       "lean": "bullish",
-      "pairs": [
-        "GBP/AUD"
-      ],
-      "match_count": 1,
-      "low_information": false,
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true,
       "detection_threshold": "prior bearish body engulfed by bullish candle"
     },
     {
@@ -1032,9 +1046,11 @@
       "name": "Bearish engulfing",
       "category": "price_action",
       "lean": "bearish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true,
+      "pairs": [
+        "EUR/NZD"
+      ],
+      "match_count": 1,
+      "low_information": false,
       "detection_threshold": "prior bullish body engulfed by bearish candle"
     },
     {
@@ -1062,9 +1078,13 @@
       "name": "Tweezer top (matched highs)",
       "category": "price_action",
       "lean": "bearish",
-      "pairs": [],
-      "match_count": 0,
-      "low_information": true,
+      "pairs": [
+        "EUR/NZD",
+        "EUR/USD",
+        "GBP/CHF"
+      ],
+      "match_count": 3,
+      "low_information": false,
       "detection_threshold": 0.0002
     },
     {
@@ -1072,11 +1092,9 @@
       "name": "Tweezer bottom (matched lows)",
       "category": "price_action",
       "lean": "bullish",
-      "pairs": [
-        "EUR/AUD"
-      ],
-      "match_count": 1,
-      "low_information": false,
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true,
       "detection_threshold": 0.0002
     },
     {
@@ -1084,11 +1102,9 @@
       "name": "Bullish harami",
       "category": "price_action",
       "lean": "bullish",
-      "pairs": [
-        "EUR/USD"
-      ],
-      "match_count": 1,
-      "low_information": false,
+      "pairs": [],
+      "match_count": 0,
+      "low_information": true,
       "detection_threshold": "today body inside prior bearish body"
     },
     {
@@ -1097,10 +1113,9 @@
       "category": "price_action",
       "lean": "bearish",
       "pairs": [
-        "AUD/NZD",
-        "EUR/GBP"
+        "EUR/AUD"
       ],
-      "match_count": 2,
+      "match_count": 1,
       "low_information": false,
       "detection_threshold": "today body inside prior bullish body"
     },
@@ -1110,10 +1125,14 @@
       "category": "price_action",
       "lean": "bullish",
       "pairs": [
-        "EUR/AUD",
-        "GBP/AUD"
+        "GBP/AUD",
+        "GBP/CAD",
+        "GBP/CHF",
+        "GBP/USD",
+        "NZD/USD",
+        "USD/CAD"
       ],
-      "match_count": 2,
+      "match_count": 6,
       "low_information": false,
       "detection_threshold": 0.35
     },
@@ -1123,10 +1142,10 @@
       "category": "price_action",
       "lean": "bearish",
       "pairs": [
-        "AUD/CHF",
         "AUD/JPY",
-        "NZD/CHF",
-        "USD/JPY"
+        "AUD/NZD",
+        "EUR/NZD",
+        "GBP/NZD"
       ],
       "match_count": 4,
       "low_information": false,
@@ -1183,15 +1202,20 @@
       "lean": "bullish",
       "description": "Stretched below moving averages and oversold, with a reversal candle forming.",
       "pairs": [
-        "NZD/USD"
+        "AUD/CAD",
+        "AUD/USD"
       ],
       "matches": [
         {
-          "display_symbol": "NZD/USD",
+          "display_symbol": "AUD/CAD",
+          "quality": "in_downtrend"
+        },
+        {
+          "display_symbol": "AUD/USD",
           "quality": "in_downtrend"
         }
       ],
-      "match_count": 1,
+      "match_count": 2,
       "low_information": false
     },
     {
@@ -1211,16 +1235,10 @@
       "category": "composite",
       "lean": "bearish",
       "description": "Downtrend: 3-bar pullback in the last 2 sessions, momentum turn down today (stochastic or RSI).",
-      "pairs": [
-        "AUD/CHF"
-      ],
-      "matches": [
-        {
-          "display_symbol": "AUD/CHF"
-        }
-      ],
-      "match_count": 1,
-      "low_information": false
+      "pairs": [],
+      "matches": [],
+      "match_count": 0,
+      "low_information": true
     },
     {
       "scan_id": "composite_breakdown_expansion",
@@ -1272,148 +1290,157 @@
       "display_symbol": "AUD/CAD",
       "symbol": "AUDCAD",
       "category": "cross",
-      "rate": 0.93613,
-      "change_pips": -87.0,
-      "change_pct": -0.92,
-      "rate_asof": "2026-12-05",
+      "rate": 0.93731,
+      "change_pips": 2.2,
+      "change_pct": 0.02,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "inside_day",
-        "nr4",
-        "nr7",
+        "composite_oversold_reversal",
+        "hammer",
+        "lh_ll",
+        "lower_lows_3",
+        "macd_bull_cross",
+        "pullback_3bar_downtrend",
         "rsi_oversold",
         "sma200_below",
         "sma20_below",
         "sma50_extended_below",
         "sma50_falling",
-        "sma9_below"
+        "sma9_below",
+        "stoch_oversold"
       ],
-      "scan_count": 9
+      "scan_count": 13
     },
     {
       "display_symbol": "AUD/CHF",
       "symbol": "AUDCHF",
       "category": "cross",
-      "rate": 0.5612,
-      "change_pips": -35.5,
-      "change_pct": -0.63,
-      "rate_asof": "2026-12-04",
+      "rate": 0.5608,
+      "change_pips": -6.0,
+      "change_pct": -0.11,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "composite_trend_pullback_short",
-        "evening_star",
-        "outside_day",
-        "price_cross_below_sma20",
-        "rsi_cross_below_50",
+        "doji",
+        "lh_ll",
+        "lower_lows_3",
         "sma200_below",
         "sma20_near",
         "sma50_below",
         "sma50_falling",
-        "sma9_above",
-        "stoch_overbought"
+        "sma9_cross_above_sma20",
+        "sma9_near"
       ],
-      "scan_count": 11
+      "scan_count": 9
     },
     {
       "display_symbol": "AUD/JPY",
       "symbol": "AUDJPY",
       "category": "cross",
-      "rate": 105.79,
-      "change_pips": -79.5,
-      "change_pct": -0.75,
-      "rate_asof": "2026-12-04",
+      "rate": 105.46,
+      "change_pips": -10.5,
+      "change_pct": -0.1,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
         "evening_star",
+        "hammer",
         "lh_ll",
         "lower_lows_3",
-        "sma200_extended_below",
-        "sma20_below",
-        "sma50_below",
-        "sma50_falling",
-        "sma9_near"
-      ],
-      "scan_count": 8
-    },
-    {
-      "display_symbol": "AUD/NZD",
-      "symbol": "AUDNZD",
-      "category": "cross",
-      "rate": 1.2236,
-      "change_pips": -48.0,
-      "change_pct": -0.39,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "bearish_harami",
-        "higher_highs_3",
-        "outside_day",
-        "sma200_above",
-        "sma20_near",
-        "sma50_falling",
-        "sma50_near",
-        "sma9_above",
-        "stoch_overbought"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "AUD/USD",
-      "symbol": "AUDUSD",
-      "category": "major",
-      "rate": 0.65831,
-      "change_pips": -36.7,
-      "change_pct": -0.55,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "lh_ll",
-        "lower_lows_3",
-        "rsi_oversold",
         "sma200_extended_below",
         "sma20_below",
         "sma50_extended_below",
         "sma50_falling",
         "sma9_below"
       ],
-      "scan_count": 8
+      "scan_count": 9
+    },
+    {
+      "display_symbol": "AUD/NZD",
+      "symbol": "AUDNZD",
+      "category": "cross",
+      "rate": 1.21707,
+      "change_pips": -75.0,
+      "change_pct": -0.61,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "evening_star",
+        "hammer",
+        "lh_ll",
+        "lower_lows_3",
+        "price_cross_below_sma20",
+        "price_cross_below_sma200",
+        "rsi_cross_below_50",
+        "sma200_below",
+        "sma20_near",
+        "sma50_below",
+        "sma50_falling",
+        "sma9_cross_above_sma20",
+        "sma9_near"
+      ],
+      "scan_count": 13
+    },
+    {
+      "display_symbol": "AUD/USD",
+      "symbol": "AUDUSD",
+      "category": "major",
+      "rate": 0.65782,
+      "change_pips": -8.0,
+      "change_pct": -0.12,
+      "rate_asof": "2026-12-07",
+      "scan_ids": [
+        "composite_oversold_reversal",
+        "higher_highs_3",
+        "lower_lows_3",
+        "outside_day",
+        "rsi_oversold",
+        "shooting_star",
+        "sma200_extended_below",
+        "sma20_below",
+        "sma50_extended_below",
+        "sma50_falling",
+        "sma9_below"
+      ],
+      "scan_count": 11
     },
     {
       "display_symbol": "CAD/CHF",
       "symbol": "CADCHF",
       "category": "cross",
-      "rate": 0.5989,
-      "change_pips": 15.0,
-      "change_pct": 0.25,
-      "rate_asof": "2026-12-04",
+      "rate": 0.5982,
+      "change_pips": -2.5,
+      "change_pct": -0.04,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "bb_breakout_up",
-        "hh_hl",
-        "higher_highs_3",
-        "nr4",
+        "doji",
+        "inside_day",
+        "pullback_3bar_uptrend",
         "rsi_overbought",
         "sma200_above",
-        "sma20_extended_above",
+        "sma20_above",
         "sma50_above",
         "sma50_rising",
-        "sma9_extended_above",
+        "sma9_above",
         "stoch_overbought"
       ],
-      "scan_count": 11
+      "scan_count": 10
     },
     {
       "display_symbol": "CAD/JPY",
       "symbol": "CADJPY",
       "category": "cross",
-      "rate": 112.89,
-      "change_pips": 14.0,
-      "change_pct": 0.12,
-      "rate_asof": "2026-12-04",
+      "rate": 112.49,
+      "change_pips": -4.5,
+      "change_pct": -0.04,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "hh_hl",
-        "nr4",
+        "doji",
+        "lh_ll",
+        "lower_lows_3",
+        "pullback_3bar_uptrend",
         "sma200_below",
         "sma20_above",
-        "sma50_above",
+        "sma50_near",
         "sma50_rising",
-        "sma9_above",
-        "stoch_overbought",
-        "stoch_overbought_turning_down"
+        "sma9_near"
       ],
       "scan_count": 9
     },
@@ -1421,14 +1448,12 @@
       "display_symbol": "CHF/JPY",
       "symbol": "CHFJPY",
       "category": "cross",
-      "rate": 188.48,
-      "change_pips": -25.0,
-      "change_pct": -0.13,
-      "rate_asof": "2026-12-04",
+      "rate": 187.99,
+      "change_pips": -5.0,
+      "change_pct": -0.03,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "lower_lows_3",
-        "outside_day",
-        "shooting_star",
+        "inside_day",
         "sma200_below",
         "sma20_below",
         "sma50_below",
@@ -1436,301 +1461,313 @@
         "sma9_below",
         "stoch_oversold"
       ],
-      "scan_count": 9
+      "scan_count": 7
     },
     {
       "display_symbol": "EUR/AUD",
       "symbol": "EURAUD",
       "category": "cross",
-      "rate": 1.6448,
-      "change_pips": 119.0,
-      "change_pct": 0.73,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "morning_star",
-        "outside_day",
-        "price_cross_above_sma20",
-        "sma200_above",
-        "sma20_near",
-        "sma50_above",
-        "sma50_rising",
-        "sma9_near",
-        "tweezer_bottom"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "EUR/CAD",
-      "symbol": "EURCAD",
-      "category": "cross",
-      "rate": 1.541,
-      "change_pips": -25.5,
-      "change_pct": -0.17,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "outside_day",
-        "rsi_oversold",
-        "sma200_below",
-        "sma20_below",
-        "sma50_below",
-        "sma50_falling",
-        "sma9_below",
-        "stoch_oversold"
-      ],
-      "scan_count": 8
-    },
-    {
-      "display_symbol": "EUR/CHF",
-      "symbol": "EURCHF",
-      "category": "cross",
-      "rate": 0.9229,
-      "change_pips": 8.0,
-      "change_pct": 0.09,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "hh_hl",
-        "price_cross_above_sma50",
-        "sma200_below",
-        "sma20_near",
-        "sma50_falling",
-        "sma50_near",
-        "sma9_above"
-      ],
-      "scan_count": 7
-    },
-    {
-      "display_symbol": "EUR/GBP",
-      "symbol": "EURGBP",
-      "category": "cross",
-      "rate": 0.8335,
-      "change_pips": -5.0,
-      "change_pct": -0.06,
-      "rate_asof": "2026-12-04",
+      "rate": 1.6512,
+      "change_pips": -2.0,
+      "change_pct": -0.01,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
         "bearish_harami",
         "doji",
         "hh_hl",
         "higher_highs_3",
-        "sma200_below",
-        "sma20_near",
-        "sma50_falling",
-        "sma50_near",
-        "sma9_near"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "EUR/JPY",
-      "symbol": "EURJPY",
-      "category": "cross",
-      "rate": 174.0,
-      "change_pips": -4.0,
-      "change_pct": -0.02,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "doji",
-        "hh_hl",
-        "sma200_below",
-        "sma20_near",
-        "sma50_below",
-        "sma50_falling",
-        "sma9_near"
-      ],
-      "scan_count": 7
-    },
-    {
-      "display_symbol": "EUR/NZD",
-      "symbol": "EURNZD",
-      "category": "cross",
-      "rate": 2.0123,
-      "change_pips": -5.0,
-      "change_pct": -0.02,
-      "rate_asof": "2026-12-05",
-      "scan_ids": [
-        "bb_breakout_up",
-        "inside_day",
-        "nr4",
-        "nr7",
-        "sma200_above",
-        "sma20_near",
-        "sma50_above",
-        "sma50_rising",
-        "sma9_above"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "EUR/USD",
-      "symbol": "EURUSD",
-      "category": "major",
-      "rate": 1.08313,
-      "change_pips": 18.7,
-      "change_pct": 0.17,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "bullish_harami",
-        "lower_lows_3",
-        "outside_day",
-        "rsi_oversold",
-        "sma200_below",
-        "sma20_below",
-        "sma50_below",
-        "sma50_falling",
-        "sma9_below",
-        "stoch_oversold",
-        "stoch_oversold_turning_up"
-      ],
-      "scan_count": 11
-    },
-    {
-      "display_symbol": "GBP/AUD",
-      "symbol": "GBPAUD",
-      "category": "cross",
-      "rate": 1.9724,
-      "change_pips": 147.0,
-      "change_pct": 0.75,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "atr_expansion",
-        "bullish_engulfing",
-        "hh_hl",
-        "morning_star",
-        "price_cross_above_sma20",
-        "sma200_above",
-        "sma20_near",
-        "sma50_above",
-        "sma50_rising",
-        "sma9_near",
-        "stoch_overbought"
-      ],
-      "scan_count": 11
-    },
-    {
-      "display_symbol": "GBP/CAD",
-      "symbol": "GBPCAD",
-      "category": "cross",
-      "rate": 1.8484,
-      "change_pips": -23.5,
-      "change_pct": -0.13,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "lh_ll",
-        "lower_lows_3",
-        "rsi_oversold",
-        "sma200_below",
-        "sma20_below",
-        "sma50_below",
-        "sma50_falling",
-        "sma9_below",
-        "stoch_oversold"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "GBP/CHF",
-      "symbol": "GBPCHF",
-      "category": "cross",
-      "rate": 1.1071,
-      "change_pips": 14.5,
-      "change_pct": 0.13,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "ema_fast_cross_above_slow",
-        "hammer",
-        "hh_hl",
-        "macd_zero_cross_up",
-        "sma200_above",
-        "sma20_near",
-        "sma50_near",
-        "sma50_rising",
-        "sma9_above",
-        "stoch_overbought"
-      ],
-      "scan_count": 10
-    },
-    {
-      "display_symbol": "GBP/JPY",
-      "symbol": "GBPJPY",
-      "category": "cross",
-      "rate": 208.69,
-      "change_pips": 1.5,
-      "change_pct": 0.01,
-      "rate_asof": "2026-12-04",
-      "scan_ids": [
-        "doji",
-        "inside_day",
-        "nr4",
-        "sma200_below",
-        "sma20_near",
-        "sma50_falling",
-        "sma50_near",
-        "sma9_near",
-        "stoch_overbought"
-      ],
-      "scan_count": 9
-    },
-    {
-      "display_symbol": "GBP/NZD",
-      "symbol": "GBPNZD",
-      "category": "cross",
-      "rate": 2.41366,
-      "change_pips": -5.4,
-      "change_pct": -0.02,
-      "rate_asof": "2026-12-05",
-      "scan_ids": [
-        "bb_breakout_up",
-        "inside_day",
         "nr4",
         "nr7",
         "sma200_above",
         "sma20_above",
         "sma50_above",
         "sma50_rising",
-        "sma9_above",
-        "stoch_overbought"
+        "sma9_above"
+      ],
+      "scan_count": 11
+    },
+    {
+      "display_symbol": "EUR/CAD",
+      "symbol": "EURCAD",
+      "category": "cross",
+      "rate": 1.5496,
+      "change_pips": 4.0,
+      "change_pct": 0.03,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "hh_hl",
+        "higher_highs_3",
+        "inverted_hammer",
+        "pullback_3bar_downtrend",
+        "shooting_star",
+        "sma200_below",
+        "sma20_below",
+        "sma50_below",
+        "sma50_falling",
+        "sma9_near"
       ],
       "scan_count": 10
+    },
+    {
+      "display_symbol": "EUR/CHF",
+      "symbol": "EURCHF",
+      "category": "cross",
+      "rate": 0.9273,
+      "change_pips": 1.0,
+      "change_pct": 0.01,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "hh_hl",
+        "higher_highs_3",
+        "inverted_hammer",
+        "shooting_star",
+        "sma200_above",
+        "sma20_above",
+        "sma50_falling",
+        "sma50_near",
+        "sma9_above",
+        "sma9_cross_above_sma20",
+        "stoch_overbought"
+      ],
+      "scan_count": 11
+    },
+    {
+      "display_symbol": "EUR/GBP",
+      "symbol": "EURGBP",
+      "category": "cross",
+      "rate": 0.8366,
+      "change_pips": 1.5,
+      "change_pct": 0.02,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "hh_hl",
+        "higher_highs_3",
+        "inverted_hammer",
+        "pullback_3bar_downtrend",
+        "shooting_star",
+        "sma200_below",
+        "sma20_near",
+        "sma50_falling",
+        "sma50_near",
+        "sma9_near"
+      ],
+      "scan_count": 10
+    },
+    {
+      "display_symbol": "EUR/JPY",
+      "symbol": "EURJPY",
+      "category": "cross",
+      "rate": 174.366,
+      "change_pips": 43.0,
+      "change_pct": 0.25,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "atr_contraction",
+        "hh_hl",
+        "higher_highs_3",
+        "price_cross_above_sma20",
+        "pullback_3bar_downtrend",
+        "sma200_below",
+        "sma20_near",
+        "sma50_falling",
+        "sma50_near",
+        "sma9_near"
+      ],
+      "scan_count": 10
+    },
+    {
+      "display_symbol": "EUR/NZD",
+      "symbol": "EURNZD",
+      "category": "cross",
+      "rate": 2.00972,
+      "change_pips": -22.5,
+      "change_pct": -0.11,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "bearish_engulfing",
+        "evening_star",
+        "inside_day",
+        "pullback_3bar_uptrend",
+        "sma200_above",
+        "sma20_near",
+        "sma50_near",
+        "sma50_rising",
+        "sma9_near",
+        "stoch_overbought",
+        "stoch_overbought_turning_down",
+        "tweezer_top"
+      ],
+      "scan_count": 12
+    },
+    {
+      "display_symbol": "EUR/USD",
+      "symbol": "EURUSD",
+      "category": "major",
+      "rate": 1.08648,
+      "change_pips": -6.2,
+      "change_pct": -0.06,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "inside_day",
+        "sma200_below",
+        "sma20_near",
+        "sma50_below",
+        "sma50_falling",
+        "sma9_near",
+        "tweezer_top"
+      ],
+      "scan_count": 7
+    },
+    {
+      "display_symbol": "GBP/AUD",
+      "symbol": "GBPAUD",
+      "category": "cross",
+      "rate": 1.9748,
+      "change_pips": 4.0,
+      "change_pct": 0.02,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "hh_hl",
+        "higher_highs_3",
+        "inverted_hammer",
+        "morning_star",
+        "shooting_star",
+        "sma200_above",
+        "sma20_near",
+        "sma50_above",
+        "sma50_rising",
+        "sma9_cross_below_sma20",
+        "sma9_near",
+        "stoch_overbought"
+      ],
+      "scan_count": 12
+    },
+    {
+      "display_symbol": "GBP/CAD",
+      "symbol": "GBPCAD",
+      "category": "cross",
+      "rate": 1.852,
+      "change_pips": -1.0,
+      "change_pct": -0.01,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "hh_hl",
+        "higher_highs_3",
+        "inverted_hammer",
+        "morning_star",
+        "nr4",
+        "nr7",
+        "shooting_star",
+        "sma200_below",
+        "sma20_below",
+        "sma50_below",
+        "sma50_falling",
+        "sma9_near"
+      ],
+      "scan_count": 12
+    },
+    {
+      "display_symbol": "GBP/CHF",
+      "symbol": "GBPCHF",
+      "category": "cross",
+      "rate": 1.1083,
+      "change_pips": -1.0,
+      "change_pct": -0.01,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "inside_day",
+        "morning_star",
+        "sma200_above",
+        "sma20_above",
+        "sma50_near",
+        "sma50_rising",
+        "sma9_above",
+        "stoch_overbought",
+        "tweezer_top"
+      ],
+      "scan_count": 9
+    },
+    {
+      "display_symbol": "GBP/JPY",
+      "symbol": "GBPJPY",
+      "category": "cross",
+      "rate": 208.42,
+      "change_pips": -0.5,
+      "change_pct": -0.0,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "inside_day",
+        "sma200_below",
+        "sma20_near",
+        "sma50_falling",
+        "sma50_near",
+        "sma9_near",
+        "stoch_overbought"
+      ],
+      "scan_count": 7
+    },
+    {
+      "display_symbol": "GBP/NZD",
+      "symbol": "GBPNZD",
+      "category": "cross",
+      "rate": 2.40384,
+      "change_pips": -103.6,
+      "change_pct": -0.43,
+      "rate_asof": "2026-12-08",
+      "scan_ids": [
+        "evening_star",
+        "lh_ll",
+        "lower_lows_3",
+        "pullback_3bar_uptrend",
+        "sma200_above",
+        "sma20_near",
+        "sma50_near",
+        "sma50_rising",
+        "sma9_near",
+        "stoch_overbought",
+        "stoch_overbought_turning_down"
+      ],
+      "scan_count": 11
     },
     {
       "display_symbol": "GBP/USD",
       "symbol": "GBPUSD",
       "category": "major",
-      "rate": 1.2986,
-      "change_pips": 15.0,
-      "change_pct": 0.12,
-      "rate_asof": "2026-12-04",
+      "rate": 1.2994,
+      "change_pips": -3.5,
+      "change_pct": -0.03,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "lh_ll",
-        "lower_lows_3",
-        "rsi_oversold",
+        "atr_contraction",
+        "doji",
+        "inside_day",
+        "morning_star",
         "sma200_below",
         "sma20_below",
         "sma50_below",
         "sma50_falling",
-        "sma9_below",
-        "stoch_oversold",
-        "stoch_oversold_turning_up"
+        "sma9_near"
       ],
-      "scan_count": 10
+      "scan_count": 9
     },
     {
       "display_symbol": "NZD/CAD",
       "symbol": "NZDCAD",
       "category": "cross",
-      "rate": 0.7656,
-      "change_pips": -39.5,
-      "change_pct": -0.51,
-      "rate_asof": "2026-12-04",
+      "rate": 0.7707,
+      "change_pips": 12.5,
+      "change_pct": 0.16,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "bb_breakout_down",
-        "lh_ll",
-        "lower_lows_3",
-        "rsi_oversold",
+        "atr_contraction",
+        "hh_hl",
+        "higher_highs_3",
+        "pullback_3bar_downtrend",
         "sma200_below",
-        "sma20_extended_below",
-        "sma50_extended_below",
+        "sma20_below",
+        "sma50_below",
         "sma50_falling",
-        "sma9_extended_below",
+        "sma9_near",
         "stoch_oversold"
       ],
       "scan_count": 10
@@ -1739,152 +1776,154 @@
       "display_symbol": "NZD/CHF",
       "symbol": "NZDCHF",
       "category": "cross",
-      "rate": 0.4586,
-      "change_pips": -11.0,
-      "change_pct": -0.24,
-      "rate_asof": "2026-12-04",
+      "rate": 0.4612,
+      "change_pips": 6.5,
+      "change_pct": 0.14,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "evening_star",
-        "lh_ll",
-        "lower_lows_3",
+        "atr_contraction",
+        "hh_hl",
+        "higher_highs_3",
+        "pullback_3bar_downtrend",
         "sma200_below",
         "sma20_near",
-        "sma50_below",
         "sma50_falling",
-        "sma9_near",
-        "stoch_oversold"
+        "sma50_near",
+        "sma9_above",
+        "stoch_oversold",
+        "stoch_oversold_turning_up"
       ],
-      "scan_count": 9
+      "scan_count": 11
     },
     {
       "display_symbol": "NZD/JPY",
       "symbol": "NZDJPY",
       "category": "cross",
-      "rate": 86.44,
-      "change_pips": -33.0,
-      "change_pct": -0.38,
-      "rate_asof": "2026-12-04",
+      "rate": 86.73,
+      "change_pips": 13.5,
+      "change_pct": 0.16,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "lh_ll",
-        "lower_lows_3",
-        "nr4",
-        "sma200_extended_below",
-        "sma20_below",
+        "hh_hl",
+        "higher_highs_3",
+        "macd_bull_cross",
+        "pullback_3bar_downtrend",
+        "sma200_below",
+        "sma20_near",
         "sma50_below",
         "sma50_falling",
-        "sma9_below"
+        "sma9_near"
       ],
-      "scan_count": 8
+      "scan_count": 9
     },
     {
       "display_symbol": "NZD/USD",
       "symbol": "NZDUSD",
       "category": "major",
-      "rate": 0.53802,
-      "change_pips": -8.6,
-      "change_pct": -0.16,
-      "rate_asof": "2026-12-04",
+      "rate": 0.53986,
+      "change_pips": 20.9,
+      "change_pct": 0.39,
+      "rate_asof": "2026-12-07",
       "scan_ids": [
-        "bb_breakout_down",
-        "composite_oversold_reversal",
-        "lh_ll",
-        "lower_lows_3",
-        "rsi_oversold",
+        "inside_day",
+        "morning_star",
         "sma200_extended_below",
         "sma20_below",
-        "sma50_extended_below",
+        "sma50_below",
         "sma50_falling",
-        "sma9_below",
-        "stoch_oversold",
-        "stoch_oversold_turning_up"
+        "sma9_near",
+        "stoch_oversold"
       ],
-      "scan_count": 12
+      "scan_count": 8
     },
     {
       "display_symbol": "USD/CAD",
       "symbol": "USDCAD",
       "category": "major",
-      "rate": 1.4234,
-      "change_pips": -34.5,
-      "change_pct": -0.24,
-      "rate_asof": "2026-12-04",
+      "rate": 1.4253,
+      "change_pips": 3.5,
+      "change_pct": 0.02,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
+        "hh_hl",
         "higher_highs_3",
-        "outside_day",
+        "inverted_hammer",
+        "morning_star",
+        "shooting_star",
         "sma200_above",
         "sma20_near",
         "sma50_near",
         "sma50_rising",
         "sma9_near"
       ],
-      "scan_count": 7
+      "scan_count": 10
     },
     {
       "display_symbol": "USD/CHF",
       "symbol": "USDCHF",
       "category": "major",
-      "rate": 0.8525,
+      "rate": 0.8529,
       "change_pips": 1.0,
       "change_pct": 0.01,
-      "rate_asof": "2026-12-04",
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "doji",
+        "gap_fill_up",
         "hh_hl",
-        "higher_highs_3",
         "nr4",
+        "nr7",
         "rsi_overbought",
         "sma200_above",
         "sma20_above",
         "sma50_above",
         "sma50_rising",
-        "sma9_extended_above",
-        "stoch_overbought"
+        "sma9_above",
+        "stoch_overbought",
+        "stoch_overbought_turning_down"
       ],
-      "scan_count": 11
+      "scan_count": 12
     },
     {
       "display_symbol": "USD/JPY",
       "symbol": "USDJPY",
       "category": "major",
-      "rate": 160.7,
-      "change_pips": -17.5,
-      "change_pct": -0.11,
-      "rate_asof": "2026-12-04",
+      "rate": 160.4,
+      "change_pips": 4.0,
+      "change_pct": 0.02,
+      "rate_asof": "2026-12-08",
       "scan_ids": [
-        "evening_star",
-        "hh_hl",
-        "nr4",
+        "lh_ll",
+        "lower_lows_3",
         "sma200_above",
-        "sma20_above",
+        "sma20_near",
         "sma50_above",
         "sma50_rising",
-        "sma9_above"
+        "sma9_near"
       ],
-      "scan_count": 8
+      "scan_count": 7
     }
   ],
   "currency_strength": {
     "methodology": "Technical strength from current scan/composite leans per pair using a net-margin rule (net = bullish_scan_count - bearish_scan_count): net >= +2 -> pair leans bullish (base +1, quote -1); net <= -2 -> bearish (base -1, quote +1); net in {-1,0,+1} -> mixed (0); no directional scans -> neutral (0). Only bullish/bearish scans count; neutral scans never contribute. Normalized = technical_strength_score / pairs_involved.",
     "snapshot_note": "Snapshot of technical scan state on trade_date only; not fundamental strength, not predictive.",
-    "trade_date": "2026-12-05",
+    "trade_date": "2026-12-08",
     "currency_count": 8,
     "sign_logic_verification": {
       "status": "ok",
-      "example_pair": "EUR/JPY",
+      "example_pair": "AUD/CAD",
       "pair_lean": "bearish",
-      "bullish_scan_count": 1,
-      "bearish_scan_count": 3,
-      "base_currency": "EUR",
-      "quote_currency": "JPY",
+      "bullish_scan_count": 5,
+      "bearish_scan_count": 8,
+      "base_currency": "AUD",
+      "quote_currency": "CAD",
       "base_contribution": -1,
       "quote_contribution": 1,
       "rule_applied": "bearish pair: base -1, quote +1",
-      "check": "EUR got -1 (expected -1), JPY got +1 (expected +1)"
+      "check": "AUD got -1 (expected -1), CAD got +1 (expected +1)"
     },
     "by_currency": {
       "AUD": {
-        "technical_strength_score": -6,
-        "technical_strength_normalized": -0.8571,
+        "technical_strength_score": -7,
+        "technical_strength_normalized": -1.0,
         "pairs_involved": 7,
         "technical_strength_label": "weak",
         "contributions": [
@@ -1892,56 +1931,56 @@
             "display_symbol": "AUD/CAD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 1,
-            "bearish_scan_count": 5
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 8
           },
           {
             "display_symbol": "AUD/CHF",
             "pair_lean": "bearish",
             "contribution": -1,
             "bullish_scan_count": 1,
-            "bearish_scan_count": 8
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "AUD/JPY",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 0,
-            "bearish_scan_count": 7
+            "bullish_scan_count": 1,
+            "bearish_scan_count": 8
+          },
+          {
+            "display_symbol": "AUD/NZD",
+            "pair_lean": "bearish",
+            "contribution": -1,
+            "bullish_scan_count": 2,
+            "bearish_scan_count": 9
           },
           {
             "display_symbol": "AUD/USD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 1,
+            "bullish_scan_count": 3,
             "bearish_scan_count": 7
           },
           {
             "display_symbol": "EUR/AUD",
             "pair_lean": "bullish",
             "contribution": -1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 0
+            "bullish_scan_count": 7,
+            "bearish_scan_count": 1
           },
           {
             "display_symbol": "GBP/AUD",
             "pair_lean": "bullish",
             "contribution": -1,
             "bullish_scan_count": 7,
-            "bearish_scan_count": 1
-          },
-          {
-            "display_symbol": "AUD/NZD",
-            "pair_lean": "mixed",
-            "contribution": 0,
-            "bullish_scan_count": 3,
             "bearish_scan_count": 3
           }
         ]
       },
       "CAD": {
-        "technical_strength_score": 5,
-        "technical_strength_normalized": 0.7143,
+        "technical_strength_score": 3,
+        "technical_strength_normalized": 0.4286,
         "pairs_involved": 7,
         "technical_strength_label": "strong",
         "contributions": [
@@ -1949,56 +1988,56 @@
             "display_symbol": "AUD/CAD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 1,
-            "bearish_scan_count": 5
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 8
           },
           {
             "display_symbol": "CAD/CHF",
             "pair_lean": "bullish",
             "contribution": 1,
-            "bullish_scan_count": 8,
+            "bullish_scan_count": 6,
             "bearish_scan_count": 2
-          },
-          {
-            "display_symbol": "CAD/JPY",
-            "pair_lean": "bullish",
-            "contribution": 1,
-            "bullish_scan_count": 5,
-            "bearish_scan_count": 3
           },
           {
             "display_symbol": "EUR/CAD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 5
-          },
-          {
-            "display_symbol": "GBP/CAD",
-            "pair_lean": "bearish",
-            "contribution": 1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 7
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 6
           },
           {
             "display_symbol": "NZD/CAD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 8
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "USD/CAD",
             "pair_lean": "bullish",
             "contribution": -1,
+            "bullish_scan_count": 6,
+            "bearish_scan_count": 1
+          },
+          {
+            "display_symbol": "CAD/JPY",
+            "pair_lean": "mixed",
+            "contribution": 0,
             "bullish_scan_count": 3,
-            "bearish_scan_count": 0
+            "bearish_scan_count": 3
+          },
+          {
+            "display_symbol": "GBP/CAD",
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 4,
+            "bearish_scan_count": 5
           }
         ]
       },
       "CHF": {
-        "technical_strength_score": -2,
-        "technical_strength_normalized": -0.2857,
+        "technical_strength_score": -5,
+        "technical_strength_normalized": -0.7143,
         "pairs_involved": 7,
         "technical_strength_label": "weak",
         "contributions": [
@@ -2007,13 +2046,13 @@
             "pair_lean": "bearish",
             "contribution": 1,
             "bullish_scan_count": 1,
-            "bearish_scan_count": 8
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "CAD/CHF",
             "pair_lean": "bullish",
             "contribution": -1,
-            "bullish_scan_count": 8,
+            "bullish_scan_count": 6,
             "bearish_scan_count": 2
           },
           {
@@ -2021,35 +2060,35 @@
             "pair_lean": "bearish",
             "contribution": -1,
             "bullish_scan_count": 1,
-            "bearish_scan_count": 7
+            "bearish_scan_count": 5
+          },
+          {
+            "display_symbol": "EUR/CHF",
+            "pair_lean": "bullish",
+            "contribution": -1,
+            "bullish_scan_count": 7,
+            "bearish_scan_count": 3
           },
           {
             "display_symbol": "GBP/CHF",
             "pair_lean": "bullish",
             "contribution": -1,
-            "bullish_scan_count": 7,
-            "bearish_scan_count": 1
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 2
           },
           {
             "display_symbol": "NZD/CHF",
-            "pair_lean": "bearish",
-            "contribution": 1,
-            "bullish_scan_count": 1,
-            "bearish_scan_count": 6
+            "pair_lean": "bullish",
+            "contribution": -1,
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 3
           },
           {
             "display_symbol": "USD/CHF",
             "pair_lean": "bullish",
             "contribution": -1,
             "bullish_scan_count": 7,
-            "bearish_scan_count": 2
-          },
-          {
-            "display_symbol": "EUR/CHF",
-            "pair_lean": "mixed",
-            "contribution": 0,
-            "bullish_scan_count": 3,
-            "bearish_scan_count": 2
+            "bearish_scan_count": 3
           }
         ]
       },
@@ -2063,56 +2102,56 @@
             "display_symbol": "EUR/AUD",
             "pair_lean": "bullish",
             "contribution": 1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 0
+            "bullish_scan_count": 7,
+            "bearish_scan_count": 1
           },
           {
             "display_symbol": "EUR/CAD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 5
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 6
           },
           {
-            "display_symbol": "EUR/JPY",
-            "pair_lean": "bearish",
-            "contribution": -1,
-            "bullish_scan_count": 1,
+            "display_symbol": "EUR/CHF",
+            "pair_lean": "bullish",
+            "contribution": 1,
+            "bullish_scan_count": 7,
             "bearish_scan_count": 3
           },
           {
             "display_symbol": "EUR/NZD",
-            "pair_lean": "bullish",
-            "contribution": 1,
-            "bullish_scan_count": 5,
-            "bearish_scan_count": 0
+            "pair_lean": "bearish",
+            "contribution": -1,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "EUR/USD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 4,
-            "bearish_scan_count": 6
-          },
-          {
-            "display_symbol": "EUR/CHF",
-            "pair_lean": "mixed",
-            "contribution": 0,
-            "bullish_scan_count": 3,
-            "bearish_scan_count": 2
+            "bullish_scan_count": 0,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "EUR/GBP",
             "pair_lean": "mixed",
             "contribution": 0,
-            "bullish_scan_count": 2,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 4
+          },
+          {
+            "display_symbol": "EUR/JPY",
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
             "bearish_scan_count": 3
           }
         ]
       },
       "GBP": {
-        "technical_strength_score": 0,
-        "technical_strength_normalized": 0.0,
+        "technical_strength_score": -1,
+        "technical_strength_normalized": -0.1429,
         "pairs_involved": 7,
         "technical_strength_label": "neutral",
         "contributions": [
@@ -2121,21 +2160,14 @@
             "pair_lean": "bullish",
             "contribution": 1,
             "bullish_scan_count": 7,
-            "bearish_scan_count": 1
-          },
-          {
-            "display_symbol": "GBP/CAD",
-            "pair_lean": "bearish",
-            "contribution": -1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 7
+            "bearish_scan_count": 3
           },
           {
             "display_symbol": "GBP/CHF",
             "pair_lean": "bullish",
             "contribution": 1,
-            "bullish_scan_count": 7,
-            "bearish_scan_count": 1
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 2
           },
           {
             "display_symbol": "GBP/JPY",
@@ -2146,24 +2178,31 @@
           },
           {
             "display_symbol": "GBP/NZD",
-            "pair_lean": "bullish",
-            "contribution": 1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 1
+            "pair_lean": "bearish",
+            "contribution": -1,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "GBP/USD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 3,
-            "bearish_scan_count": 7
+            "bullish_scan_count": 1,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "EUR/GBP",
             "pair_lean": "mixed",
             "contribution": 0,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 3
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 4
+          },
+          {
+            "display_symbol": "GBP/CAD",
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 4,
+            "bearish_scan_count": 5
           }
         ]
       },
@@ -2177,29 +2216,15 @@
             "display_symbol": "AUD/JPY",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 0,
-            "bearish_scan_count": 7
-          },
-          {
-            "display_symbol": "CAD/JPY",
-            "pair_lean": "bullish",
-            "contribution": -1,
-            "bullish_scan_count": 5,
-            "bearish_scan_count": 3
+            "bullish_scan_count": 1,
+            "bearish_scan_count": 8
           },
           {
             "display_symbol": "CHF/JPY",
             "pair_lean": "bearish",
             "contribution": 1,
             "bullish_scan_count": 1,
-            "bearish_scan_count": 7
-          },
-          {
-            "display_symbol": "EUR/JPY",
-            "pair_lean": "bearish",
-            "contribution": 1,
-            "bullish_scan_count": 1,
-            "bearish_scan_count": 3
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "GBP/JPY",
@@ -2209,81 +2234,95 @@
             "bearish_scan_count": 3
           },
           {
+            "display_symbol": "CAD/JPY",
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 3
+          },
+          {
+            "display_symbol": "EUR/JPY",
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 3
+          },
+          {
             "display_symbol": "NZD/JPY",
-            "pair_lean": "bearish",
-            "contribution": 1,
-            "bullish_scan_count": 0,
-            "bearish_scan_count": 7
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "USD/JPY",
-            "pair_lean": "bullish",
-            "contribution": -1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 1
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 2
           }
         ]
       },
       "NZD": {
-        "technical_strength_score": -6,
-        "technical_strength_normalized": -0.8571,
+        "technical_strength_score": 2,
+        "technical_strength_normalized": 0.2857,
         "pairs_involved": 7,
-        "technical_strength_label": "weak",
+        "technical_strength_label": "strong",
         "contributions": [
           {
+            "display_symbol": "AUD/NZD",
+            "pair_lean": "bearish",
+            "contribution": 1,
+            "bullish_scan_count": 2,
+            "bearish_scan_count": 9
+          },
+          {
             "display_symbol": "EUR/NZD",
-            "pair_lean": "bullish",
-            "contribution": -1,
-            "bullish_scan_count": 5,
-            "bearish_scan_count": 0
+            "pair_lean": "bearish",
+            "contribution": 1,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "GBP/NZD",
-            "pair_lean": "bullish",
-            "contribution": -1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 1
+            "pair_lean": "bearish",
+            "contribution": 1,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "NZD/CAD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 2,
-            "bearish_scan_count": 8
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 5
           },
           {
             "display_symbol": "NZD/CHF",
-            "pair_lean": "bearish",
-            "contribution": -1,
-            "bullish_scan_count": 1,
-            "bearish_scan_count": 6
-          },
-          {
-            "display_symbol": "NZD/JPY",
-            "pair_lean": "bearish",
-            "contribution": -1,
-            "bullish_scan_count": 0,
-            "bearish_scan_count": 7
+            "pair_lean": "bullish",
+            "contribution": 1,
+            "bullish_scan_count": 5,
+            "bearish_scan_count": 3
           },
           {
             "display_symbol": "NZD/USD",
             "pair_lean": "bearish",
             "contribution": -1,
-            "bullish_scan_count": 4,
-            "bearish_scan_count": 8
+            "bullish_scan_count": 2,
+            "bearish_scan_count": 4
           },
           {
-            "display_symbol": "AUD/NZD",
+            "display_symbol": "NZD/JPY",
             "pair_lean": "mixed",
             "contribution": 0,
             "bullish_scan_count": 3,
-            "bearish_scan_count": 3
+            "bearish_scan_count": 4
           }
         ]
       },
       "USD": {
-        "technical_strength_score": 7,
-        "technical_strength_normalized": 1.0,
+        "technical_strength_score": 6,
+        "technical_strength_normalized": 0.8571,
         "pairs_involved": 7,
         "technical_strength_label": "strong",
         "contributions": [
@@ -2291,50 +2330,50 @@
             "display_symbol": "AUD/USD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 1,
+            "bullish_scan_count": 3,
             "bearish_scan_count": 7
           },
           {
             "display_symbol": "EUR/USD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 4,
-            "bearish_scan_count": 6
+            "bullish_scan_count": 0,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "GBP/USD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 3,
-            "bearish_scan_count": 7
+            "bullish_scan_count": 1,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "NZD/USD",
             "pair_lean": "bearish",
             "contribution": 1,
-            "bullish_scan_count": 4,
-            "bearish_scan_count": 8
+            "bullish_scan_count": 2,
+            "bearish_scan_count": 4
           },
           {
             "display_symbol": "USD/CAD",
             "pair_lean": "bullish",
             "contribution": 1,
-            "bullish_scan_count": 3,
-            "bearish_scan_count": 0
+            "bullish_scan_count": 6,
+            "bearish_scan_count": 1
           },
           {
             "display_symbol": "USD/CHF",
             "pair_lean": "bullish",
             "contribution": 1,
             "bullish_scan_count": 7,
-            "bearish_scan_count": 2
+            "bearish_scan_count": 3
           },
           {
             "display_symbol": "USD/JPY",
-            "pair_lean": "bullish",
-            "contribution": 1,
-            "bullish_scan_count": 6,
-            "bearish_scan_count": 1
+            "pair_lean": "mixed",
+            "contribution": 0,
+            "bullish_scan_count": 3,
+            "bearish_scan_count": 2
           }
         ]
       }
@@ -2343,11 +2382,11 @@
       "USD",
       "CAD",
       "JPY",
-      "GBP",
+      "NZD",
       "EUR",
+      "GBP",
       "CHF",
-      "AUD",
-      "NZD"
+      "AUD"
     ]
   }
 }
