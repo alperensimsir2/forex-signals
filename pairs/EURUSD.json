@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-08T11:59:51Z",
-  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09T07:46:05Z",
+  "trade_date": "2026-12-09",
   "display_symbol": "EUR/USD",
   "symbol": "EURUSD",
   "category": "major",
@@ -5189,32 +5189,32 @@
     {
       "date": "2026-12-08",
       "open": 1.08712,
-      "high": 1.08772,
-      "low": 1.08594,
-      "close": 1.086485,
+      "high": 1.08769,
+      "low": 1.08357,
+      "close": 1.08646,
       "sma_9": 1.08477,
       "sma_20": 1.09067,
       "sma_50": 1.10492,
       "sma_200": 1.13806,
-      "rsi_14": 37.038419,
-      "macd": -0.006074,
+      "rsi_14": 37.008551,
+      "macd": -0.006076,
       "macd_signal": -0.006441,
-      "macd_hist": 0.000367,
+      "macd_hist": 0.000365,
       "bb_upper": 1.10249,
       "bb_middle": 1.09067,
       "bb_lower": 1.07885,
-      "stoch_k": 30.45052,
-      "stoch_d": 24.928996
+      "stoch_k": 30.409408,
+      "stoch_d": 24.915292
     }
   ],
   "latest_state": {
-    "rsi_14": 37.038419,
-    "stoch_k": 30.45052,
-    "stoch_d": 24.928996,
-    "macd": -0.006074,
+    "rsi_14": 37.008551,
+    "stoch_k": 30.409408,
+    "stoch_d": 24.915292,
+    "macd": -0.006076,
     "macd_signal": -0.006441,
-    "macd_hist": 0.000367,
-    "atr_14": 0.005014,
+    "macd_hist": 0.000365,
+    "atr_14": 0.005182,
     "bb_width_vs_6mo_low_pct": 55.6,
     "donchian_high_20": 1.101,
     "donchian_low_20": 1.07901,
@@ -5223,6 +5223,7 @@
   },
   "scan_ids": [
     "bearish_harami",
+    "hammer",
     "inside_day",
     "sma200_below",
     "sma20_near",
@@ -5230,6 +5231,6 @@
     "sma50_falling",
     "sma9_near"
   ],
-  "scan_count": 7,
+  "scan_count": 8,
   "composites_matched": []
 }
