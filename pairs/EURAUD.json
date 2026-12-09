@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-09T07:46:05Z",
+  "generated_at": "2026-12-09T13:03:56Z",
   "trade_date": "2026-12-09",
   "display_symbol": "EUR/AUD",
   "symbol": "EURAUD",
@@ -5191,29 +5191,29 @@
       "open": 1.6513,
       "high": 1.6531,
       "low": 1.6468,
-      "close": 1.6488,
-      "sma_9": 1.6434,
-      "sma_20": 1.64264,
-      "sma_50": 1.6207,
-      "sma_200": 1.6319,
-      "rsi_14": 59.062493,
-      "macd": 0.007533,
-      "macd_signal": 0.008155,
-      "macd_hist": -0.000622,
-      "bb_upper": 1.66241,
-      "bb_middle": 1.64264,
-      "bb_lower": 1.62288,
-      "stoch_k": 54.162728,
-      "stoch_d": 48.813969
+      "close": 1.651,
+      "sma_9": 1.64364,
+      "sma_20": 1.64275,
+      "sma_50": 1.62075,
+      "sma_200": 1.63191,
+      "rsi_14": 60.838097,
+      "macd": 0.007709,
+      "macd_signal": 0.00819,
+      "macd_hist": -0.000481,
+      "bb_upper": 1.66269,
+      "bb_middle": 1.64275,
+      "bb_lower": 1.62282,
+      "stoch_k": 56.160911,
+      "stoch_d": 49.48003
     }
   ],
   "latest_state": {
-    "rsi_14": 59.062493,
-    "stoch_k": 54.162728,
-    "stoch_d": 48.813969,
-    "macd": 0.007533,
-    "macd_signal": 0.008155,
-    "macd_hist": -0.000622,
+    "rsi_14": 60.838097,
+    "stoch_k": 56.160911,
+    "stoch_d": 49.48003,
+    "macd": 0.007709,
+    "macd_signal": 0.00819,
+    "macd_hist": -0.000481,
     "atr_14": 0.011913,
     "bb_width_vs_6mo_low_pct": 73.8,
     "donchian_high_20": 1.6676,
@@ -5222,6 +5222,7 @@
     "low_52w": 1.5776
   },
   "scan_ids": [
+    "doji",
     "lh_ll",
     "nr4",
     "nr7",
@@ -5230,8 +5231,8 @@
     "sma20_near",
     "sma50_above",
     "sma50_rising",
-    "sma9_near"
+    "sma9_above"
   ],
-  "scan_count": 9,
+  "scan_count": 10,
   "composites_matched": []
 }
