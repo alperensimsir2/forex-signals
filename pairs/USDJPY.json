@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-10T11:22:25Z",
+  "generated_at": "2026-12-10T15:34:30Z",
   "trade_date": "2026-12-10",
   "display_symbol": "USD/JPY",
   "symbol": "USDJPY",
@@ -5189,32 +5189,32 @@
     {
       "date": "2026-12-10",
       "open": 161.06,
-      "high": 161.21,
+      "high": 161.23,
       "low": 160.75,
-      "close": 161.11,
-      "sma_9": 160.795,
-      "sma_20": 159.933,
-      "sma_50": 158.929,
+      "close": 161.2,
+      "sma_9": 160.805,
+      "sma_20": 159.937,
+      "sma_50": 158.931,
       "sma_200": 159.11,
-      "rsi_14": 67.533092,
-      "macd": 0.597325,
-      "macd_signal": 0.530592,
-      "macd_hist": 0.066733,
-      "bb_upper": 161.65,
-      "bb_middle": 159.933,
-      "bb_lower": 158.216,
-      "stoch_k": 78.600208,
-      "stoch_d": 73.849428
+      "rsi_14": 68.270802,
+      "macd": 0.604504,
+      "macd_signal": 0.532028,
+      "macd_hist": 0.072476,
+      "bb_upper": 161.667,
+      "bb_middle": 159.937,
+      "bb_lower": 158.207,
+      "stoch_k": 79.58705,
+      "stoch_d": 74.178375
     }
   ],
   "latest_state": {
-    "rsi_14": 67.533092,
-    "stoch_k": 78.600208,
-    "stoch_d": 73.849428,
-    "macd": 0.597325,
-    "macd_signal": 0.530592,
-    "macd_hist": 0.066733,
-    "atr_14": 0.709714,
+    "rsi_14": 68.270802,
+    "stoch_k": 79.58705,
+    "stoch_d": 74.178375,
+    "macd": 0.604504,
+    "macd_signal": 0.532028,
+    "macd_hist": 0.072476,
+    "atr_14": 0.711142,
     "bb_width_vs_6mo_low_pct": 56.3,
     "donchian_high_20": 161.68,
     "donchian_low_20": 158.4,
@@ -5222,6 +5222,7 @@
     "low_52w": 152.379
   },
   "scan_ids": [
+    "hammer",
     "inside_day",
     "nr4",
     "sma200_above",
@@ -5230,6 +5231,6 @@
     "sma50_rising",
     "sma9_near"
   ],
-  "scan_count": 7,
+  "scan_count": 8,
   "composites_matched": []
 }
