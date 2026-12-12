@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-11T16:43:16Z",
-  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-12T12:22:30Z",
+  "trade_date": "2026-12-12",
   "display_symbol": "GBP/USD",
   "symbol": "GBPUSD",
   "category": "major",
@@ -5190,7 +5190,7 @@
       "date": "2026-12-11",
       "open": 1.2906,
       "high": 1.2972,
-      "low": 1.2898,
+      "low": 1.2894,
       "close": 1.2921,
       "sma_9": 1.29843,
       "sma_20": 1.30373,
@@ -5203,23 +5203,23 @@
       "bb_upper": 1.31625,
       "bb_middle": 1.30373,
       "bb_lower": 1.29121,
-      "stoch_k": 25.281679,
-      "stoch_d": 36.444638
+      "stoch_k": 25.775759,
+      "stoch_d": 36.609331
     }
   ],
   "latest_state": {
     "rsi_14": 31.244141,
-    "stoch_k": 25.281679,
-    "stoch_d": 36.444638,
+    "stoch_k": 25.775759,
+    "stoch_d": 36.609331,
     "macd": -0.007319,
     "macd_signal": -0.007106,
     "macd_hist": -0.000212,
-    "atr_14": 0.007121,
+    "atr_14": 0.00715,
     "bb_width_vs_6mo_low_pct": 48.4,
     "donchian_high_20": 1.3174,
-    "donchian_low_20": 1.2898,
+    "donchian_low_20": 1.2894,
     "high_52w": 1.36758,
-    "low_52w": 1.2898
+    "low_52w": 1.2894
   },
   "scan_ids": [
     "inverted_hammer",
@@ -5230,9 +5230,8 @@
     "sma20_below",
     "sma50_below",
     "sma50_falling",
-    "sma9_below",
-    "tweezer_bottom"
+    "sma9_below"
   ],
-  "scan_count": 10,
+  "scan_count": 9,
   "composites_matched": []
 }
