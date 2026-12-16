@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-16T10:14:37Z",
+  "generated_at": "2026-12-16T12:38:57Z",
   "trade_date": "2026-12-16",
   "display_symbol": "EUR/NZD",
   "symbol": "EURNZD",
@@ -5191,29 +5191,29 @@
       "open": 2.00555,
       "high": 2.01325,
       "low": 2.005,
-      "close": 2.0076100826263,
-      "sma_9": 2.00503,
-      "sma_20": 2.00556,
-      "sma_50": 2.00039,
+      "close": 2.0060300827026,
+      "sma_9": 2.00486,
+      "sma_20": 2.00548,
+      "sma_50": 2.00036,
       "sma_200": 1.98715,
-      "rsi_14": 53.946748,
-      "macd": 0.001565,
-      "macd_signal": 0.00209,
-      "macd_hist": -0.000524,
-      "bb_upper": 2.01517,
-      "bb_middle": 2.00556,
-      "bb_lower": 1.99595,
-      "stoch_k": 43.359071,
-      "stoch_d": 35.873842
+      "rsi_14": 52.280278,
+      "macd": 0.001439,
+      "macd_signal": 0.002064,
+      "macd_hist": -0.000625,
+      "bb_upper": 2.01504,
+      "bb_middle": 2.00548,
+      "bb_lower": 1.99592,
+      "stoch_k": 41.348888,
+      "stoch_d": 35.203781
     }
   ],
   "latest_state": {
-    "rsi_14": 53.946748,
-    "stoch_k": 43.359071,
-    "stoch_d": 35.873842,
-    "macd": 0.001565,
-    "macd_signal": 0.00209,
-    "macd_hist": -0.000524,
+    "rsi_14": 52.280278,
+    "stoch_k": 41.348888,
+    "stoch_d": 35.203781,
+    "macd": 0.001439,
+    "macd_signal": 0.002064,
+    "macd_hist": -0.000625,
     "atr_14": 0.0094,
     "bb_width_vs_6mo_low_pct": 15.1,
     "donchian_high_20": 2.0207,
@@ -5222,6 +5222,7 @@
     "low_52w": 1.9435
   },
   "scan_ids": [
+    "doji",
     "hh_hl",
     "higher_highs_3",
     "inverted_hammer",
@@ -5233,6 +5234,6 @@
     "sma9_cross_below_sma20",
     "sma9_near"
   ],
-  "scan_count": 10,
+  "scan_count": 11,
   "composites_matched": []
 }
