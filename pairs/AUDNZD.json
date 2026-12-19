@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-19T02:24:35Z",
+  "generated_at": "2026-12-19T06:37:09Z",
   "trade_date": "2026-12-19",
   "display_symbol": "AUD/NZD",
   "symbol": "AUDNZD",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2026-12-19",
-      "open": 1.20451,
-      "high": 1.20915,
-      "low": 1.20351,
+      "open": 1.20763,
+      "high": 1.20763,
+      "low": 1.20763,
       "close": 1.2076300382614,
       "sma_9": 1.20735,
       "sma_20": 1.21367,
@@ -5214,7 +5214,7 @@
     "macd": -0.005132,
     "macd_signal": -0.004637,
     "macd_hist": -0.000495,
-    "atr_14": 0.007363,
+    "atr_14": 0.007114,
     "bb_width_vs_6mo_low_pct": 68.3,
     "donchian_high_20": 1.22942,
     "donchian_low_20": 1.1974,
@@ -5222,17 +5222,16 @@
     "low_52w": 1.1751
   },
   "scan_ids": [
-    "bullish_engulfing",
-    "higher_highs_3",
-    "outside_day",
+    "inside_day",
+    "nr4",
+    "nr7",
     "pullback_3bar_downtrend",
     "sma200_below",
     "sma20_near",
     "sma50_below",
     "sma50_falling",
-    "sma9_near",
-    "tweezer_top"
+    "sma9_near"
   ],
-  "scan_count": 10,
+  "scan_count": 9,
   "composites_matched": []
 }

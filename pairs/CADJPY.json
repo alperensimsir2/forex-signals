@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-19T02:24:35Z",
+  "generated_at": "2026-12-19T06:37:09Z",
   "trade_date": "2026-12-19",
   "display_symbol": "CAD/JPY",
   "symbol": "CADJPY",
@@ -5190,7 +5190,7 @@
       "date": "2026-12-18",
       "open": 111.79,
       "high": 112.24,
-      "low": 111.57,
+      "low": 111.52,
       "close": 112.16,
       "sma_9": 112.194,
       "sma_20": 112.344,
@@ -5214,7 +5214,7 @@
     "macd": 0.030412,
     "macd_signal": 0.098905,
     "macd_hist": -0.068493,
-    "atr_14": 0.576582,
+    "atr_14": 0.580154,
     "bb_width_vs_6mo_low_pct": 3.2,
     "donchian_high_20": 113.42,
     "donchian_low_20": 111.51,
@@ -5230,8 +5230,9 @@
     "sma20_near",
     "sma50_falling",
     "sma50_near",
-    "sma9_near"
+    "sma9_near",
+    "tweezer_bottom"
   ],
-  "scan_count": 9,
+  "scan_count": 10,
   "composites_matched": []
 }
