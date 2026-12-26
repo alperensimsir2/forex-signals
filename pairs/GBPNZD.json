@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-26T03:12:03Z",
+  "generated_at": "2026-12-26T07:30:12Z",
   "trade_date": "2026-12-26",
   "display_symbol": "GBP/NZD",
   "symbol": "GBPNZD",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2026-12-26",
-      "open": 2.37298,
-      "high": 2.37298,
-      "low": 2.36827,
+      "open": 2.37088,
+      "high": 2.37088,
+      "low": 2.37088,
       "close": 2.3708798885345,
       "sma_9": 2.37798,
       "sma_20": 2.39062,
@@ -5214,7 +5214,7 @@
     "macd": -0.007003,
     "macd_signal": -0.00396,
     "macd_hist": -0.003043,
-    "atr_14": 0.009795,
+    "atr_14": 0.009495,
     "bb_width_vs_6mo_low_pct": 76.2,
     "donchian_high_20": 2.4177,
     "donchian_low_20": 2.3663,
@@ -5222,9 +5222,10 @@
     "low_52w": 2.2438
   },
   "scan_ids": [
-    "evening_star",
-    "lh_ll",
+    "atr_contraction",
+    "inside_day",
     "nr4",
+    "nr7",
     "sma200_above",
     "sma20_below",
     "sma50_below",
@@ -5232,6 +5233,6 @@
     "sma9_near",
     "stoch_oversold"
   ],
-  "scan_count": 9,
+  "scan_count": 10,
   "composites_matched": []
 }
