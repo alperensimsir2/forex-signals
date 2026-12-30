@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2026-12-30T03:36:01Z",
+  "generated_at": "2026-12-30T08:08:56Z",
   "trade_date": "2026-12-30",
   "display_symbol": "GBP/CHF",
   "symbol": "GBPCHF",
@@ -5190,7 +5190,7 @@
       "date": "2026-12-30",
       "open": 1.1053,
       "high": 1.1063,
-      "low": 1.1035,
+      "low": 1.1034,
       "close": 1.1035,
       "sma_9": 1.10476,
       "sma_20": 1.10943,
@@ -5214,7 +5214,7 @@
     "macd": -0.000483,
     "macd_signal": 0.000454,
     "macd_hist": -0.000938,
-    "atr_14": 0.004986,
+    "atr_14": 0.004993,
     "bb_width_vs_6mo_low_pct": 76.2,
     "donchian_high_20": 1.1198,
     "donchian_low_20": 1.1004,
@@ -5224,6 +5224,7 @@
   "scan_ids": [
     "atr_contraction",
     "evening_star",
+    "lh_ll",
     "price_cross_below_sma50",
     "sma200_above",
     "sma20_below",
@@ -5232,6 +5233,6 @@
     "sma9_near",
     "tweezer_bottom"
   ],
-  "scan_count": 9,
+  "scan_count": 10,
   "composites_matched": []
 }
