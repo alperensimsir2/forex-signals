@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T03:53:11Z",
+  "generated_at": "2027-01-01T08:39:11Z",
   "trade_date": "2027-01-01",
   "display_symbol": "EUR/NZD",
   "symbol": "EURNZD",
@@ -5190,7 +5190,7 @@
       "date": "2027-01-01",
       "open": 1.9818,
       "high": 1.9821,
-      "low": 1.9818,
+      "low": 1.98022,
       "close": 1.9818999767303,
       "sma_9": 1.98302,
       "sma_20": 1.99115,
@@ -5214,7 +5214,7 @@
     "macd": -0.005442,
     "macd_signal": -0.004716,
     "macd_hist": -0.000726,
-    "atr_14": 0.007954,
+    "atr_14": 0.008066,
     "bb_width_vs_6mo_low_pct": 62.7,
     "donchian_high_20": 2.0147,
     "donchian_low_20": 1.9758,
@@ -5223,10 +5223,9 @@
   },
   "scan_ids": [
     "atr_contraction",
+    "doji",
     "inside_day",
-    "inverted_hammer",
     "nr4",
-    "shooting_star",
     "sma200_below",
     "sma20_near",
     "sma50_below",
@@ -5234,6 +5233,6 @@
     "sma9_near",
     "stoch_oversold"
   ],
-  "scan_count": 11,
+  "scan_count": 10,
   "composites_matched": []
 }

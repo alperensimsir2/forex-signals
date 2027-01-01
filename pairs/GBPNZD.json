@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T03:53:11Z",
+  "generated_at": "2027-01-01T08:39:11Z",
   "trade_date": "2027-01-01",
   "display_symbol": "GBP/NZD",
   "symbol": "GBPNZD",
@@ -5190,7 +5190,7 @@
       "date": "2027-01-01",
       "open": 2.38342,
       "high": 2.38342,
-      "low": 2.38342,
+      "low": 2.37922,
       "close": 2.3834199905396,
       "sma_9": 2.37395,
       "sma_20": 2.382,
@@ -5222,10 +5222,11 @@
     "low_52w": 2.2438
   },
   "scan_ids": [
+    "doji",
+    "hammer",
     "inside_day",
     "macd_bull_cross",
     "nr4",
-    "nr7",
     "price_cross_above_sma20",
     "pullback_3bar_downtrend",
     "sma200_above",
@@ -5234,6 +5235,6 @@
     "sma50_near",
     "sma9_above"
   ],
-  "scan_count": 11,
+  "scan_count": 12,
   "composites_matched": []
 }
