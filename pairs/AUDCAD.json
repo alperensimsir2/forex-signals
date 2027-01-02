@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-02T03:34:06Z",
+  "generated_at": "2027-01-02T07:58:48Z",
   "trade_date": "2027-01-02",
   "display_symbol": "AUD/CAD",
   "symbol": "AUDCAD",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2027-01-02",
-      "open": 0.93575,
-      "high": 0.93575,
-      "low": 0.93522,
+      "open": 0.93568,
+      "high": 0.93568,
+      "low": 0.93568,
       "close": 0.93567997217178,
       "sma_9": 0.93459,
       "sma_20": 0.9328,
@@ -5214,7 +5214,7 @@
     "macd": -0.001819,
     "macd_signal": -0.003012,
     "macd_hist": 0.001193,
-    "atr_14": 0.003804,
+    "atr_14": 0.003766,
     "bb_width_vs_6mo_low_pct": 23.0,
     "donchian_high_20": 0.93918,
     "donchian_low_20": 0.92312,
@@ -5223,7 +5223,7 @@
   },
   "scan_ids": [
     "atr_contraction",
-    "hammer",
+    "inside_day",
     "nr4",
     "nr7",
     "sma200_below",
@@ -5231,9 +5231,8 @@
     "sma50_falling",
     "sma50_near",
     "sma9_near",
-    "tweezer_bottom",
     "tweezer_top"
   ],
-  "scan_count": 11,
+  "scan_count": 10,
   "composites_matched": []
 }
