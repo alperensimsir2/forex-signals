@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T08:39:11Z",
-  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-02T03:34:06Z",
+  "trade_date": "2027-01-02",
   "display_symbol": "NZD/CHF",
   "symbol": "NZDCHF",
   "category": "cross",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2027-01-01",
-      "open": 0.4652,
+      "open": 0.4647,
       "high": 0.4656,
-      "low": 0.4652,
+      "low": 0.4647,
       "close": 0.4652,
       "sma_9": 0.46523,
       "sma_20": 0.46486,
@@ -5214,7 +5214,7 @@
     "macd": 0.000871,
     "macd_signal": 0.000995,
     "macd_hist": -0.000124,
-    "atr_14": 0.002745,
+    "atr_14": 0.002759,
     "bb_width_vs_6mo_low_pct": 0.8,
     "donchian_high_20": 0.4667,
     "donchian_low_20": 0.4604,
@@ -5224,18 +5224,14 @@
   "scan_ids": [
     "atr_contraction",
     "bb_squeeze",
-    "doji",
     "inside_day",
-    "inverted_hammer",
     "nr4",
-    "nr7",
-    "shooting_star",
     "sma200_below",
     "sma20_near",
     "sma50_near",
     "sma50_rising",
     "sma9_near"
   ],
-  "scan_count": 13,
+  "scan_count": 9,
   "composites_matched": []
 }

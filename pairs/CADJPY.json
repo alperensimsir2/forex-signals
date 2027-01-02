@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T08:39:11Z",
-  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-02T03:34:06Z",
+  "trade_date": "2027-01-02",
   "display_symbol": "CAD/JPY",
   "symbol": "CADJPY",
   "category": "cross",
@@ -5190,7 +5190,7 @@
       "date": "2027-01-01",
       "open": 112.68,
       "high": 112.68,
-      "low": 112.66,
+      "low": 112.64,
       "close": 112.66,
       "sma_9": 112.84,
       "sma_20": 112.497,
@@ -5225,7 +5225,6 @@
     "atr_contraction",
     "inside_day",
     "macd_bear_cross",
-    "marubozu_bearish",
     "nr4",
     "nr7",
     "sma200_below",
@@ -5234,6 +5233,6 @@
     "sma50_near",
     "sma9_near"
   ],
-  "scan_count": 11,
+  "scan_count": 10,
   "composites_matched": []
 }

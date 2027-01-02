@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
-  "generated_at": "2027-01-01T08:39:11Z",
-  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-02T03:34:06Z",
+  "trade_date": "2027-01-02",
   "display_symbol": "EUR/CHF",
   "symbol": "EURCHF",
   "category": "cross",
@@ -5188,9 +5188,9 @@
     },
     {
       "date": "2027-01-01",
-      "open": 0.9221,
+      "open": 0.9216,
       "high": 0.9225,
-      "low": 0.9221,
+      "low": 0.9216,
       "close": 0.9221,
       "sma_9": 0.92306,
       "sma_20": 0.9268,
@@ -5214,7 +5214,7 @@
     "macd": -0.000507,
     "macd_signal": 0.000374,
     "macd_hist": -0.000882,
-    "atr_14": 0.004206,
+    "atr_14": 0.004216,
     "bb_width_vs_6mo_low_pct": 54.0,
     "donchian_high_20": 0.9365,
     "donchian_low_20": 0.9194,
@@ -5223,13 +5223,11 @@
   },
   "scan_ids": [
     "atr_contraction",
-    "doji",
     "inside_day",
-    "inverted_hammer",
+    "morning_star",
     "nr4",
     "nr7",
     "pullback_3bar_downtrend",
-    "shooting_star",
     "sma200_below",
     "sma20_near",
     "sma50_falling",
@@ -5237,6 +5235,6 @@
     "sma9_near",
     "stoch_oversold"
   ],
-  "scan_count": 14,
+  "scan_count": 12,
   "composites_matched": []
 }
